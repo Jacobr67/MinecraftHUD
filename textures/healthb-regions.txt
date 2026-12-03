@@ -1,0 +1,10 @@
+# minecraft-hud: which rectangles of the game's HUD sheet (data/pics/healthb.png, 512x512) are replaced.
+# field x y w h  -- the mod only patches a rectangle when the game's TextureRegion field has exactly this rectangle.
+dl 0 128 128 128
+dk 129 128 128 128
+dj 384 128 128 128
+cC 0 260 420 220
+cD 0 484 15 28
+cE 15 484 260 28
+cF 275 484 15 28
+cG 0 36 290 28

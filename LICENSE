@@ -1,0 +1,25 @@
+CREDITS AND LICENSE - Minecraft HUD 0.2.0 (mod for EdenMods)
+============================================================
+
+AUTHOR
+- Minecraft HUD (code, pixel art, documentation): Jacob Rasmussen.
+
+LICENSE
+- Minecraft HUD: All rights reserved unless stated otherwise.
+
+ART
+- All textures in this mod (hearts, food icons, oxygen bar, digits, slots, selected-slot frame,
+  status panel) are original pixel art drawn for this mod. No Minecraft or Mojang textures, icons
+  or fonts are included or used. "Minecraft-style" only describes the look.
+- Minecraft is a trademark of Mojang Synergies AB. This mod is not affiliated with, endorsed by or
+  supported by Mojang or Microsoft.
+
+THIRD-PARTY SOFTWARE
+- None bundled in this mod. It requires EdenMods (Eden Mod Loader 0.7.0+), which bundles
+  ASM 9.7.1 under the BSD-3-Clause license (see CREDITS-LICENSE.txt in the loader download).
+
+GAME CONTENT AND AFFILIATION
+- No game files are included in this download, and no game files are copied, modified or
+  redistributed. The game's HUD image is only changed in memory while the game runs.
+- Unofficial community project for Eden Crafters. Not affiliated with, endorsed by or supported by Osaris Games.
+- All game content and trademarks belong to Osaris Games.

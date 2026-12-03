@@ -1,0 +1,12 @@
+{
+  "id": "minecraft-hud",
+  "name": "Minecraft HUD",
+  "version": "0.2.0",
+  "author": "Jacob Rasmussen",
+  "loaderApi": 2,
+  "description": "Minecraft-inspired HUD: 10 pixel hearts for health, 10 food icons for energy and a thin XP-style oxygen bar right above the hotbar, plus chunky grey bevelled slots with a bright selected-slot frame. Original pixel art; the game files are not changed. Switch it off in the mod menu to get the normal HUD back.",
+  "gameBuild": [
+    "be41d0ea44900656b1d3a60fe7a11c987a99dfae6a1a53f04749ef7200669d46"
+  ],
+  "entrypoint": "edenmod.mods.minecrafthud.MinecraftHudMod"
+}

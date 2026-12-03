@@ -1,0 +1,24 @@
+# minecraft-hud: sprites in hud-icons.png (name x y w h), 1 texel = 1 pixel-art pixel
+heart_full 0 0 9 9
+heart_half 10 0 9 9
+heart_empty 20 0 9 9
+heart_flash 30 0 9 9
+food_full 40 0 9 9
+food_half 50 0 9 9
+food_empty 60 0 9 9
+bar_back 70 0 1 5
+bar_fill 72 0 1 5
+bar_fill_low 74 0 1 5
+bar_tick 76 0 1 5
+white 78 0 1 1
+d0 0 12 3 5
+d1 4 12 3 5
+d2 8 12 3 5
+d3 12 12 3 5
+d4 16 12 3 5
+d5 20 12 3 5
+d6 24 12 3 5
+d7 28 12 3 5
+d8 32 12 3 5
+d9 36 12 3 5
+d% 40 12 3 5
